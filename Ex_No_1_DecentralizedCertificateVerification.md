@@ -42,4 +42,5 @@ High-Level Overview:
 <img width="1920" height="1200" alt="Screenshot (350)" src="https://github.com/user-attachments/assets/c8fa923b-ca22-4b75-a52a-f602b44885a0" />
 
 # Result:
+Thus, the smart contract for decentralized certificate verification was successfully developed and deployed on the Ethereum blockchain.
 
